@@ -1,0 +1,249 @@
+{
+  "single_metrics": [
+    {
+      "optin_latency": 5.251585006713867,
+      "optin_fee": 0,
+      "transfer_latency": 5.184251070022583,
+      "transfer_fee": 0,
+      "freeze_latency": 5.258136034011841,
+      "freeze_fee": 0,
+      "total_latency": 15.693972110748291,
+      "total_fee": 0
+    },
+    {
+      "optin_latency": 5.1745688915252686,
+      "optin_fee": 0,
+      "transfer_latency": 5.221075773239136,
+      "transfer_fee": 0,
+      "freeze_latency": 5.1596999168396,
+      "freeze_fee": 0,
+      "total_latency": 15.555344581604004,
+      "total_fee": 0
+    },
+    {
+      "optin_latency": 5.527077913284302,
+      "optin_fee": 0,
+      "transfer_latency": 4.717847108840942,
+      "transfer_fee": 0,
+      "freeze_latency": 5.247081995010376,
+      "freeze_fee": 0,
+      "total_latency": 15.49200701713562,
+      "total_fee": 0
+    },
+    {
+      "optin_latency": 5.134889841079712,
+      "optin_fee": 0,
+      "transfer_latency": 5.242043733596802,
+      "transfer_fee": 0,
+      "freeze_latency": 5.14103889465332,
+      "freeze_fee": 0,
+      "total_latency": 15.517972469329834,
+      "total_fee": 0
+    },
+    {
+      "optin_latency": 5.0457258224487305,
+      "optin_fee": 0,
+      "transfer_latency": 5.222714900970459,
+      "transfer_fee": 0,
+      "freeze_latency": 5.330579996109009,
+      "freeze_fee": 0,
+      "total_latency": 15.599020719528198,
+      "total_fee": 0
+    },
+    {
+      "optin_latency": 5.29977822303772,
+      "optin_fee": 0,
+      "transfer_latency": 5.241087913513184,
+      "transfer_fee": 0,
+      "freeze_latency": 5.2305920124053955,
+      "freeze_fee": 0,
+      "total_latency": 15.771458148956299,
+      "total_fee": 0
+    },
+    {
+      "optin_latency": 5.268025875091553,
+      "optin_fee": 0,
+      "transfer_latency": 5.281260013580322,
+      "transfer_fee": 0,
+      "freeze_latency": 5.317737817764282,
+      "freeze_fee": 0,
+      "total_latency": 15.867023706436157,
+      "total_fee": 0
+    },
+    {
+      "optin_latency": 5.291856050491333,
+      "optin_fee": 0,
+      "transfer_latency": 5.30099081993103,
+      "transfer_fee": 0,
+      "freeze_latency": 5.294307231903076,
+      "freeze_fee": 0,
+      "total_latency": 15.88715410232544,
+      "total_fee": 0
+    },
+    {
+      "optin_latency": 5.367494106292725,
+      "optin_fee": 0,
+      "transfer_latency": 5.312343120574951,
+      "transfer_fee": 0,
+      "freeze_latency": 5.309981822967529,
+      "freeze_fee": 0,
+      "total_latency": 15.989819049835205,
+      "total_fee": 0
+    },
+    {
+      "optin_latency": 5.3071370124816895,
+      "optin_fee": 0,
+      "transfer_latency": 5.33870792388916,
+      "transfer_fee": 0,
+      "freeze_latency": 5.284190893173218,
+      "freeze_fee": 0,
+      "total_latency": 15.930035829544067,
+      "total_fee": 0
+    },
+    {
+      "optin_latency": 5.310535907745361,
+      "optin_fee": 0,
+      "transfer_latency": 5.31139874458313,
+      "transfer_fee": 0,
+      "freeze_latency": 5.3079118728637695,
+      "freeze_fee": 0,
+      "total_latency": 15.92984652519226,
+      "total_fee": 0
+    },
+    {
+      "optin_latency": 5.32432222366333,
+      "optin_fee": 0,
+      "transfer_latency": 5.359016180038452,
+      "transfer_fee": 0,
+      "freeze_latency": 5.319691896438599,
+      "freeze_fee": 0,
+      "total_latency": 16.00303030014038,
+      "total_fee": 0
+    },
+    {
+      "optin_latency": 5.305081129074097,
+      "optin_fee": 0,
+      "transfer_latency": 5.368514060974121,
+      "transfer_fee": 0,
+      "freeze_latency": 5.311141014099121,
+      "freeze_fee": 0,
+      "total_latency": 15.984736204147339,
+      "total_fee": 0
+    },
+    {
+      "optin_latency": 5.323667049407959,
+      "optin_fee": 0,
+      "transfer_latency": 5.259030103683472,
+      "transfer_fee": 0,
+      "freeze_latency": 5.316256999969482,
+      "freeze_fee": 0,
+      "total_latency": 15.898954153060913,
+      "total_fee": 0
+    },
+    {
+      "optin_latency": 5.304964065551758,
+      "optin_fee": 0,
+      "transfer_latency": 5.253566026687622,
+      "transfer_fee": 0,
+      "freeze_latency": 5.245250940322876,
+      "freeze_fee": 0,
+      "total_latency": 15.803781032562256,
+      "total_fee": 0
+    },
+    {
+      "optin_latency": 5.284203052520752,
+      "optin_fee": 0,
+      "transfer_latency": 5.210169792175293,
+      "transfer_fee": 0,
+      "freeze_latency": 5.1814048290252686,
+      "freeze_fee": 0,
+      "total_latency": 15.675777673721313,
+      "total_fee": 0
+    },
+    {
+      "optin_latency": 5.165944814682007,
+      "optin_fee": 0,
+      "transfer_latency": 5.2322070598602295,
+      "transfer_fee": 0,
+      "freeze_latency": 5.253962993621826,
+      "freeze_fee": 0,
+      "total_latency": 15.652114868164062,
+      "total_fee": 0
+    },
+    {
+      "optin_latency": 5.214143991470337,
+      "optin_fee": 0,
+      "transfer_latency": 5.149733304977417,
+      "transfer_fee": 0,
+      "freeze_latency": 5.245323896408081,
+      "freeze_fee": 0,
+      "total_latency": 15.609201192855835,
+      "total_fee": 0
+    },
+    {
+      "optin_latency": 5.200808048248291,
+      "optin_fee": 0,
+      "transfer_latency": 5.183703899383545,
+      "transfer_fee": 0,
+      "freeze_latency": 5.216986179351807,
+      "freeze_fee": 0,
+      "total_latency": 15.601498126983643,
+      "total_fee": 0
+    },
+    {
+      "optin_latency": 5.159281015396118,
+      "optin_fee": 0,
+      "transfer_latency": 5.193365097045898,
+      "transfer_fee": 0,
+      "freeze_latency": 5.166179895401001,
+      "freeze_fee": 0,
+      "total_latency": 15.518826007843018,
+      "total_fee": 0
+    }
+  ],
+  "batch_metrics": {
+    "25": {
+      "batch_optin_latency": 10.631027936935425,
+      "optin_fee_per_student": 0,
+      "batch_transfer_latency": 10.589581966400146,
+      "transfer_fee_per_student": 0,
+      "batch_freeze_latency": 10.63832712173462,
+      "freeze_fee_per_student": 0,
+      "total_batch_latency": 31.85893702507019,
+      "throughput_cred_per_sec": 0.7847091690575612,
+      "batch_size": 25
+    },
+    "50": {
+      "batch_optin_latency": 16.020275115966797,
+      "optin_fee_per_student": 0,
+      "batch_transfer_latency": 16.048051834106445,
+      "transfer_fee_per_student": 0,
+      "batch_freeze_latency": 16.06411600112915,
+      "freeze_fee_per_student": 0,
+      "total_batch_latency": 48.13244295120239,
+      "throughput_cred_per_sec": 1.0388003794174954,
+      "batch_size": 50
+    },
+    "75": {
+      "batch_optin_latency": 21.43978977203369,
+      "optin_fee_per_student": 0,
+      "batch_transfer_latency": 21.420627117156982,
+      "transfer_fee_per_student": 0,
+      "batch_freeze_latency": 21.422545909881592,
+      "freeze_fee_per_student": 0,
+      "total_batch_latency": 64.28296279907227,
+      "throughput_cred_per_sec": 1.166716603191202,
+      "batch_size": 75
+    }
+  },
+  "verification_metrics": {
+    "verification_latency": 0.2133948802947998,
+    "has_asset": true,
+    "is_frozen": true,
+    "amount": 1
+  },
+  "revocation_metrics": {
+    "revocation_latency": 4.958445072174072,
+    "revocation_fee": 0
+  }
+}
